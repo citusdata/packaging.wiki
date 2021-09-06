@@ -4,7 +4,7 @@ Packaging process consists of several steps
 Files and the changes performed in the files are as below
 
 * Packaging configuration files
- *test
+ * test
 
 2. Build and publish packages into packagecloud repo
 3. Build and publish packages into Microsoft Packages

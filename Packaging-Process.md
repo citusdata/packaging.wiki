@@ -1,5 +1,5 @@
 Packaging process consists of several steps
-1. Update version information in packaging files and checking whether packages are being built successfully
+1. Update version information in packaging files and checking whether packages are being built successfully: At this step, packaging configuration files configure, configure.in pkgvars and packaging type specific files are updated with the new version information
 2. Build and publish packages into packagecloud repo
 3. Build and publish packages into Microsoft Packages
 4. Update version information for docker images 

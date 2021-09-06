@@ -16,6 +16,7 @@ Packaging process consists of several steps
     |citus-enterprise             | all-enterprise                     |
     |pg-auto-failover             | all-pgautofailover                 |
     |pg-auto-failover-enterprise  | all-pgautofailover-enterprise      |
+
     https://github.com/citusdata/packaging/actions/workflows/update_package_properties.yml
 
 

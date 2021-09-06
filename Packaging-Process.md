@@ -9,6 +9,9 @@ Packaging process consists of several steps
        * citus.spec: Version information in Version, Source0 is changed and a new changelog entry is added into changelog field
        * debian/changelog: New changelog entries are added at the top of the file
     To execute and complete this step following pipeline should be executed with appropriate parameters
+    
+    https://github.com/citusdata/packaging/actions/workflows/update_package_properties.yml
+
 
     |Application                  |Branch                              |
     |-----------------------------|------------------------------------|
@@ -17,8 +20,7 @@ Packaging process consists of several steps
     |pg-auto-failover             | all-pgautofailover                 |
     |pg-auto-failover-enterprise  | all-pgautofailover-enterprise      |
 
-    https://github.com/citusdata/packaging/actions/workflows/update_package_properties.yml
-
+   
 
 2. Build and publish packages into packagecloud repo
 3. Build and publish packages into Microsoft Packages

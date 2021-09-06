@@ -11,10 +11,10 @@ Packaging process consists of several steps
     To execute and complete this step following pipeline should be executed with appropriate parameters
 
     |Application                  |Branch                              |
-    |-----------------------------|-------------                       |
+    |-----------------------------|------------------------------------|
     |   citus                     | all-citus                          |
-    |citus-enterprise             | all-enterprise       |
-    |pg-auto-failover             | all-pgautofailover         |
+    |citus-enterprise             | all-enterprise                     |
+    |pg-auto-failover             | all-pgautofailover                 |
     |pg-auto-failover-enterprise  | all-pgautofailover-enterprise      |
     https://github.com/citusdata/packaging/actions/workflows/update_package_properties.yml
 

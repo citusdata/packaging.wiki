@@ -3,11 +3,11 @@ Packaging process consists of several steps
 
     Files and the changes performed in the files are as below
 
-* Packaging configuration files
-    * pkgvars: Version information is changed in this file. 
-* Packaging type specific files
-    * citus.spec: Version information in Version, Source0 is changed and a new changelog entry is added into changelog field
-    * debian/changelog: New changelog entries are added at the top of the file
+    * Packaging configuration files
+        * pkgvars: Version information is changed in this file. 
+    * Packaging type specific files
+       * citus.spec: Version information in Version, Source0 is changed and a new changelog entry is added into changelog field
+       * debian/changelog: New changelog entries are added at the top of the file
 
 2. Build and publish packages into packagecloud repo
 3. Build and publish packages into Microsoft Packages

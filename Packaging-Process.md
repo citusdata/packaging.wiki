@@ -1,5 +1,5 @@
 Packaging process consists of several steps
-1. Update version information in packaging files and checking whether packages are being built successfully: At this step, packaging configuration files   packaging type specific files (i.e. deb and rpm) are updated with the new version information
+1. Updates version information in packaging files and opens a PR to be reviewed: At this step, packaging configuration files   packaging type specific files (i.e. deb and rpm) are updated with the new version information
 
     Files and the changes performed in the files are as below
 
@@ -35,7 +35,23 @@ Packaging process consists of several steps
    
 
 2. Build and publish packages into packagecloud repo
+    This is an automatically triggered pipeline when the pipeline in the first step is executed. This pipeline is executed twice. Once PR is opened and once PR is reviewed and merged. Before merge, only packages are built but they aren't pushed. After PR close so merge operation, packages is built again bu this time they are pushed.
 3. Build and publish packages into Microsoft Packages
+    This step is only available for enterprise applications(i.e. citus-enterprise and pg-auto-failover-enterprise). 
+    The pipeline and the packaging code for this step are both hosted on Azure Devops. Since there is no connection with our main repository,i.e GitHub, we need to trigger this pipeline manually. Sources are stored in the below Azure Devops Repo 
+
+https://msdata.visualstudio.com/Database%20Systems/_git/citus-packaging
+
+There are two branches that stores our packaging codes
+1. 'all-enterprise': Stores citus-enterprise packaging codes
+2. 'all-pg-auto-failover-enterprise': Stores all-pg-auto-failover-enterprise codes
+There is one more branch in this repository 'repoclient' ,  which stores Microsoft Packages client, ehich enables us pushing and listing packages and 
+listing repositories
+Pipeline address is as below
+https://msdata.visualstudio.com/Database%20Systems/_build?definitionId=10018&_a=summary
+
+This pipeline is automatically executed when code is pushed into 'all-enterprise' and 'all-pg-auto-failover-enterprise'. If succeeefully completed, packages will be pushed into Microsoft 
+
 4. Update version information for docker images 
 5. Build and publish docker images
 6. Update version information for pgxn

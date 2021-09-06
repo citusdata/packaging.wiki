@@ -10,13 +10,18 @@ Packaging process consists of several steps
        * debian/changelog: New changelog entries are added at the top of the file
     To execute and complete this step following pipeline should be executed with appropriate parameters
    
+    Pipeline to be executed is as below
 
     https://github.com/citusdata/packaging/actions/workflows/update_package_properties.yml
     
+    When pipeline is opened, you can see the "Run Workflow" button at the top left of the executions list as below
+    
+    First branch should be chosen for the parameters to appear
+
     ![image](https://user-images.githubusercontent.com/1596331/132225147-b1983451-98e9-4b9e-9f4f-9393b3814df0.png)
 
 
-
+    Available branches and their corresponding project to be chosen as below
 
 
 

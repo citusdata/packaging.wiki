@@ -9,9 +9,10 @@ Packaging process consists of several steps
        * citus.spec: Version information in Version, Source0 is changed and a new changelog entry is added into changelog field
        * debian/changelog: New changelog entries are added at the top of the file
     To execute and complete this step following pipeline should be executed with appropriate parameters
-    |Application                  |Branch       |
-    |-----------------------------|-------------|
-    |   citus                     | all-citus |
+
+    |Application                  |Branch                              |
+    |-----------------------------|-------------                       |
+    |   citus                     | all-citus                          |
     |citus-enterprise             | all-enterprise       |
     |pg-auto-failover             | all-pgautofailover         |
     |pg-auto-failover-enterprise  | all-pgautofailover-enterprise      |

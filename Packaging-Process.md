@@ -13,6 +13,7 @@ Packaging process consists of several steps
     https://github.com/citusdata/packaging/actions/workflows/update_package_properties.yml
 
 
+
     |Application                  |Branch                              |
     |-----------------------------|------------------------------------|
     |   citus                     | all-citus                          |

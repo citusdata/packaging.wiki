@@ -1,7 +1,7 @@
 Packaging process consists of several steps
 1. Update version information in packaging files and checking whether packages are being built successfully: At this step, packaging configuration files   packaging type specific files (i.e. deb and rpm) are updated with the new version information
 
-Files and the changes performed in the files are as below
+    Files and the changes performed in the files are as below
 
 * Packaging configuration files
     * pkgvars: Version information is changed in this file. 

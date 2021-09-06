@@ -10,6 +10,8 @@ Packaging process consists of several steps
        * debian/changelog: New changelog entries are added at the top of the file
     To execute and complete this step following pipeline should be executed with appropriate parameters
     
+    ![image](https://user-images.githubusercontent.com/1596331/132225147-b1983451-98e9-4b9e-9f4f-9393b3814df0.png)
+
     https://github.com/citusdata/packaging/actions/workflows/update_package_properties.yml
 
 

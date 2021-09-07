@@ -98,8 +98,15 @@ After completion of pipeline, a PR is created for changes to be checked.
 7. Pgxn Publish pipeline.
 After merging the changes performed in step 6, Pgxn publish pipeline is triggered automatically. Results can be checked in the below address,
 https://github.com/citusdata/packaging/actions/workflows/build_package.yml
-After successful completion of this release, 
-7. Create an issue for pgdg repositories
+After successful completion of this release, package should be checked whether it is updated on pgxn site using the address below
+https://pgxn.org/dist/citus/
+
+8. Create an issue for pgdg repositories
+
+After completion of all the steps above, lastly an issue should be opened in postgresql redmine site from https://redmine.postgresql.org/projects/pgrpms/issues/new
+
+A sample issue is as below. 
+https://redmine.postgresql.org/issues/6693
 
 Some steps is not executed for some applications. 
 Steps to be applied according to the applications

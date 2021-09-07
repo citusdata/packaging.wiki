@@ -53,6 +53,21 @@ https://msdata.visualstudio.com/Database%20Systems/_build?definitionId=10018&_a=
 This pipeline is automatically executed when code is pushed into 'all-enterprise' and 'all-pg-auto-failover-enterprise'. If succeeefully completed, packages will be pushed into Microsoft 
 
 4. Update version information for docker images 
+    Docker image files include citus version information to define the citus version to be downloaded. A docker file exists for each postgres version. 
+This step automatically updates the citus version information in these docker files.
+There are four docker files that is used to publish images and one docker-compose file to create a multi-node citus stack .However, first four are only updated. There is no need to update the nightly since it is getting the latest citus. 
+    * main -> https://github.com/citusdata/docker/blob/master/Dockerfile
+    * alpine -> https://github.com/citusdata/docker/blob/master/alpine/Dockerfile
+    * postgres-12 -> https://github.com/citusdata/docker/blob/master/postgres-12/Dockerfile
+    * docker-compose -> https://github.com/citusdata/docker/blob/master/docker-compose.yml
+    * nightly -> https://github.com/citusdata/docker/blob/master/nightly/Dockerfile
+There is a manuel triggered pipeline to trigger update version information in these files. After execution of pipeline changes are performed and a pull request is created for changes to be controlled and approved. Pipeline address is as below. master branch should be chosen and parameters should be filled with related version info. 
+
+https://github.com/citusdata/docker/actions/workflows/update_version.yml
+
+![image](https://user-images.githubusercontent.com/1596331/132317309-86951fb3-8b9e-4266-9775-0c28cb4db2f2.png)
+
+    
 5. Build and publish docker images
 6. Update version information for pgxn
 7. Create an issue for pgdg repositories

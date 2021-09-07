@@ -69,11 +69,40 @@ https://github.com/citusdata/docker/actions/workflows/update_version.yml
 
     
 5. Build and publish docker images
+After completion of step 4; i.e. created PR approved and merged; "Publish docker image" is triggered and this pipeline builds and publishes the docker images mentioned in step 4. 
+
+When publishin these images, tags for the related version are created as well for main, alpine and postgres-12 images
+
+Tags created for each images defined above is as below:
+Suppose that version is as X.Y.Z. Following tags should be created and pushed into DockerHub
+* citusdata/citus:X
+* citusdata/citus:X.Y
+* citusdata/citus:X.Y.Z
+* citusdata/citus:X-alpine
+* citusdata/citus:X.Y-alpine
+* citusdata/citus:X.Y.Z-alpine
+* citusdata/citus:X-pg12
+* citusdata/citus:X.Y-pg12
+* citusdata/citus:X.Y.Z-pg12
+
+After completion of this pipeline, images should be checked on dockerhub in the address below
+https://hub.docker.com/repository/registry-1.docker.io/citusdata/citus/tags?page=1&ordering=last_updated
+
 6. Update version information for pgxn
+ This pipeline updates the version information on PGXN files below
+
+* META.json
+* pkgvars
+
+After completion of pipeline, a PR is created for changes to be checked. 
+7. Pgxn Publish pipeline.
+After merging the changes performed in step 6, Pgxn publish pipeline is triggered automatically. Results can be checked in the below address,
+https://github.com/citusdata/packaging/actions/workflows/build_package.yml
+After successful completion of this release, 
 7. Create an issue for pgdg repositories
 
 Some steps is not executed for some applications. 
-Steps to be applied accord,ng to the applications
+Steps to be applied according to the applications
 
 |Application                  |Applied steps|
 |-----------------------------|-------------|

@@ -114,7 +114,7 @@ Steps to be applied according to the applications
 
 |Application                  |Applied steps|
 |-----------------------------|-------------|
-|   citus                     | 1,2,4,5,6,7 |
+|   citus                     | 1,2,4,5,6,7,8 |
 |citus-enterprise             | 1,2,3       |
 |pg-auto-failover             | 1,2         |
 |pg-auto-failover-enterprise  | 1,2,3       |

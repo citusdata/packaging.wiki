@@ -95,6 +95,7 @@ https://hub.docker.com/repository/registry-1.docker.io/citusdata/citus/tags?page
 * pkgvars
 
 After completion of pipeline, a PR is created for changes to be checked. 
+
 7. Pgxn Publish pipeline.
 After merging the changes performed in step 6, Pgxn publish pipeline is triggered automatically. Results can be checked in the below address,
 https://github.com/citusdata/packaging/actions/workflows/build_package.yml
